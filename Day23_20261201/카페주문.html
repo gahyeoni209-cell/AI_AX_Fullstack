@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가현 카페 주문</title>
+</head>
+
+<body>
+
+    <h1>☕ 가현 카페</h1>
+    <p>오늘도 맛있는 커피 한 잔!</p>
+
+    <hr>
+
+    <h2>BEST MENU</h2>
+
+    <ul>
+        <li>
+            <img src="https://picsum.photos/id/425/200/150"
+                 alt="아메리카노 이미지"
+                 width="200"
+                 height="150">
+            <p>아메리카노 - 3,000원</p>
+            <input type="checkbox" name="menu" value="아메리카노">
+            아메리카노 선택
+        </li>
+
+        <li>
+            <img src="https://picsum.photos/id/431/200/150"
+                 alt="카페라떼 이미지"
+                 width="200"
+                 height="150">
+            <p>카페라떼 - 4,000원</p>
+            <input type="checkbox" name="menu" value="카페라떼">
+            카페라떼 선택
+        </li>
+
+        <li>
+            <img src="https://picsum.photos/id/225/200/150"
+                 alt="티 이미지"
+                 width="200"
+                 height="150">
+            <p>오늘의 티 - 5,000원</p>
+            <input type="checkbox" name="menu" value="티">
+            티 선택
+        </li>
+    </ul>
+    <ul>
+        <li>
+            <img src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/05/28/134009096.3.jpg"
+                 alt="블루베리스무디 이미지"
+                 width="200"
+                 height="150">
+            <p>블루베리스무디 - 7,000원</p>
+            <input type="checkbox" name="menu" value="블루베리스무디">
+            블루베리스무디 선택
+        </li>
+
+    <hr>
+
+    <h2>주문 정보 입력</h2>
+
+    <p>주문자 이름</p>
+    <input type="text"
+           name="username"
+           placeholder="이름을 입력하세요"
+           minlength="2"
+           maxlength="10"
+           required>
+
+    <p>전화번호</p>
+    <input type="tel"
+           name="phone"
+           autocomplete="tel"
+           pattern="01[0-9]-?[0-9]{3,4}-?[0-9]{4}"
+           placeholder="010-1234-5678"
+           required>
+
+    <p>이메일</p>
+    <input type="email"
+           name="email"
+           placeholder="test@gmail.com">
+
+    <p>비밀번호</p>
+    <input type="password"
+           name="password"
+           minlength="4"
+           maxlength="10"
+           autocomplete="new-password"
+           placeholder="비밀번호 4~10자">
+
+    <hr>
+
+    <h2>음료 사이즈 선택</h2>
+
+    <input type="radio" name="size" value="small">
+    Small
+
+    <input type="radio" name="size" value="medium">
+    Medium
+
+    <input type="radio" name="size" value="large">
+    Large
+
+    <hr>
+
+    <h2>음료 온도 선택</h2>
+
+    <input type="radio" name="temperature" value="hot">
+    HOT
+
+    <input type="radio" name="temperature" value="ice">
+    ICE
+
+    <hr>
+
+    <h2>추가 옵션</h2>
+
+    <input type="checkbox" name="option" value="shot">
+    샷 추가
+
+    <input type="checkbox" name="option" value="syrup">
+    시럽 추가
+
+    <input type="checkbox" name="option" value="cream">
+    휘핑크림 추가
+
+    <hr>
+
+    <h2>주문 수량</h2>
+
+    <input type="number"
+           name="quantity"
+           min="1"
+           max="10"
+           placeholder="수량 입력">
+
+    <hr>
+
+    <h2>주문 순서</h2>
+
+    <ol>
+        <li>메뉴 선택</li>
+        <li>주문자 정보 입력</li>
+        <li>음료 옵션 선택</li>
+        <li>주문 완료 버튼 누르기</li>
+    </ol>
+
+    <hr>
+
+    <input type="button" value="주문하기">
+
+</body>
+</html>
